@@ -1,7 +1,7 @@
 {
-  "versionCode": 10080,
-  "versionName": "1.0.8",
-  "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.0.8/EVADN-MESSENGER-1.0.8.apk",
-  "sha256": "2ed53292a55c6f2173c92c73e452dca93750b96ba9a8e8ab80b56b07a5b689db",
-  "notes": "Auto-update built in, push wake-up, story thumbnails."
+  "versionCode": 10100,
+  "versionName": "1.1.0",
+  "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.1.0/EVADN-MESSENGER-1.1.0.apk",
+  "sha256": "417b33f48a4c54fe60ca29d0e661abcf5223068a5beec57082cefc8d843fc3d7",
+  "notes": "Block/report contacts, Play ready."
 }
