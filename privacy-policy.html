@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EVADN MESSENGER — Privacy Policy</title>
+<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.6;color:#16211c}h1{color:#0b3d2e}</style>
+</head><body>
+<h1>EVADN MESSENGER — Privacy Policy</h1>
+<p><strong>Owner and creator: Joshua Hutton.</strong> Last updated: 24 December 2026.
+Contact: <a href="mailto:vapestationnz@gmail.com">vapestationnz@gmail.com</a></p>
+<h2>The short version</h2>
+<p>EVADN MESSENGER has no accounts and no sign-up. Your messages, calls, pictures, files and stories go directly phone-to-phone, encrypted in transit. We do not sell data, show ads, or track you for advertising. There is no server storing your conversations.</p>
+<h2>What stays on your phone</h2>
+<ul>
+<li>Your EVADN code, display name, contacts, message history, stories and settings.</li>
+<li>Received pictures (also copied to Pictures/EVADN MESSENGER) and files (Download/EVADN MESSENGER).</li>
+<li>Deleting the app deletes this data. There is no cloud backup by us.</li>
+</ul>
+<h2>What travels over the internet</h2>
+<ul>
+<li><strong>Calls, messages, pictures, files, stories:</strong> sent peer-to-peer between the two phones using WebRTC with DTLS encryption. Content does not pass through our servers.</li>
+<li><strong>Signalling and presence:</strong> to find each other, phones exchange connection details (app codes, timing, IP addresses and call setup data) through public MQTT brokers. The broker can see that metadata, but not message content.</li>
+<li><strong>Push wake-up:</strong> so calls and messages can wake a closed app, a wake-only notification (type and sender code — no message content, no location, no media) is sent through our small relay and Firebase Cloud Messaging (Google). Your Firebase push token and app code are stored by the relay so it can wake your phone; only people you have added as contacts can trigger a wake-up.</li>
+<li><strong>Live location:</strong> only when both people agree, per contact. Coordinates are encrypted in transit, shown only to the person you agreed to share with, and never stored by us — only the latest point is kept on the phones while sharing, and it is cleared when sharing stops. Either person can pause or stop instantly. Location is never shared without agreement.</li>
+</ul>
+<h2>Permissions and why</h2>
+<ul>
+<li>Microphone and camera: voice/video calls, voice messages, camera and stories.</li>
+<li>Location (including background location): only for live location sharing you turn on, so it keeps updating while the app is in the background during an agreed share. A notification is shown the whole time you are sharing.</li>
+<li>Notifications and full-screen intent: incoming call and message alerts.</li>
+<li>Foreground service: staying reachable for calls/messages and agreed location sharing.</li>
+</ul>
+<h2>Children</h2>
+<p>EVADN MESSENGER is intended for users aged 18 and over.</p>
+<h2>Your choices</h2>
+<p>You can remove or block any contact at any time; blocked people cannot message, call, share stories/location with you, or wake your phone. To report abuse, email <a href="mailto:vapestationnz@gmail.com">vapestationnz@gmail.com</a>. To delete your data, delete the app; to ask about the push relay record for your code, email us and we will remove it.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the updated version will be posted at this address with a new date.</p>
+</body></html>
