@@ -1,7 +1,7 @@
 {
-  "versionCode": 10160,
-  "versionName": "1.1.6",
-  "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.1.6/EVADN-MESSENGER-1.1.6.apk",
-  "sha256": "353df6ace6600f0c10e48e2835a312f85f2ef7537dc6955cad3deb6b0ef1e97a",
-  "notes": "Push reliability fix."
+  "versionCode": 10170,
+  "versionName": "1.1.7",
+  "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.1.7/EVADN-MESSENGER-1.1.7.apk",
+  "sha256": "03f9d0c6b713f58aeb61bf6dfc7ea6059571e032892cf7fa03d00eb193873c41",
+  "notes": "Instant messaging."
 }
