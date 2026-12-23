@@ -1,0 +1,7 @@
+{
+  "versionCode": 10070,
+  "versionName": "1.0.7",
+  "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.0.7/EVADN-MESSENGER-1.0.7.apk",
+  "sha256": "824775218a482856e0a343c2f7cef388eee3475d47efa330d5f13e41e382dbb0",
+  "notes": "Push wake-up built in, story thumbnails, tidy story viewer, crash hardening."
+}
