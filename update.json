@@ -1,7 +1,7 @@
 {
-  "versionCode": 10110,
-  "versionName": "1.1.1",
-  "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.1.1/EVADN-MESSENGER-1.1.1.apk",
-  "sha256": "d46cd24b86238afe00803dd346a9f9ca8727d92b771513adfddd9fe54022921c",
-  "notes": "Connection fix with relay."
+  "versionCode": 10120,
+  "versionName": "1.1.2",
+  "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.1.2/EVADN-MESSENGER-1.1.2.apk",
+  "sha256": "f895f31ba29d3b85221b75f20ced7e46b614c71b73e57780f0f7c3d730d243f0",
+  "notes": "Contacts stay + backup/restore."
 }
