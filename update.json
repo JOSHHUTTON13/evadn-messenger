@@ -1,7 +1,7 @@
 {
- "versionCode": 10320,
- "versionName": "1.3.2",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.3.2/EVADN-MESSENGER-1.3.2.apk",
- "sha256": "b6aa543d31b7bdf1e646a69fae5597dea2cd99872b8592e5240ef2a7c044d537",
+ "versionCode": 10330,
+ "versionName": "1.3.3",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.3.3/EVADN-MESSENGER-1.3.3.apk",
+ "sha256": "48e18059d7c2fe74f70bf46fe9e7a87ea5e585757a34403d544007388396f476",
  "notes": "Fix Google sign-in crash."
 }
