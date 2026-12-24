@@ -1,7 +1,7 @@
 {
- "versionCode": 10190,
- "versionName": "1.1.9",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.1.9/EVADN-MESSENGER-1.1.9.apk",
- "sha256": "101ee54c5d08f1bce03fc345620f2b72d916cfef6467cda19d4c49ad3a9403f9",
- "notes": "Cross-network call fix."
+ "versionCode": 10200,
+ "versionName": "1.2.0",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.2.0/EVADN-MESSENGER-1.2.0.apk",
+ "sha256": "ee5ae4d52ed05f6f4f5adf26e3cd87690709cf7903489931261b2fb2ab17c6f2",
+ "notes": "Version at bottom + cross-network call fix."
 }
