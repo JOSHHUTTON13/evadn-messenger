@@ -1,7 +1,7 @@
 {
- "versionCode": 10260,
- "versionName": "1.2.6",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.2.6/EVADN-MESSENGER-1.2.6.apk",
- "sha256": "5ce4907f49bdfb56b8e40c88eef64019eb6d3c2f8b15c70d5a8e51754f7ddbf5",
- "notes": "Faster call connect + max camera quality."
+ "versionCode": 10270,
+ "versionName": "1.2.7",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.2.7/EVADN-MESSENGER-1.2.7.apk",
+ "sha256": "068333843f01d5a67d793fbc1160c4d45500307f939854e4a9cfd3c795f87165",
+ "notes": "Tidy overhaul: stories, pinned chats, clean list, bottom nav, dark theme."
 }
