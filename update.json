@@ -1,7 +1,7 @@
 {
- "versionCode": 10240,
- "versionName": "1.2.4",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.2.4/EVADN-MESSENGER-1.2.4.apk",
- "sha256": "f1901381d8acf89ce5fe6ed712866bf2263ada67d737d81b4f1c2f07c4065a60",
- "notes": "Index mailbox update. Offline messages more reliable."
+ "versionCode": 10250,
+ "versionName": "1.2.5",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.2.5/EVADN-MESSENGER-1.2.5.apk",
+ "sha256": "5f896b6a069d2fec429a23a62d74430c81d3001c5c00d40d8f84e4aa9313187c",
+ "notes": "Message reactions: long-press to like/love. Relay calls fixed."
 }
