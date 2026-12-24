@@ -1,7 +1,7 @@
 {
-  "versionCode": 10170,
-  "versionName": "1.1.7",
-  "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.1.7/EVADN-MESSENGER-1.1.7.apk",
-  "sha256": "03f9d0c6b713f58aeb61bf6dfc7ea6059571e032892cf7fa03d00eb193873c41",
-  "notes": "Instant messaging."
+  "versionCode": 10180,
+  "versionName": "1.1.8",
+  "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.1.8/EVADN-MESSENGER-1.1.8.apk",
+  "sha256": "05207ef795082dc81be8b6e83ab6292e7680a8a54464b15fdbde2a30ef5d7dd4",
+  "notes": "Relay quota fix."
 }
