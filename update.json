@@ -1,7 +1,7 @@
 {
- "versionCode": 10250,
- "versionName": "1.2.5",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.2.5/EVADN-MESSENGER-1.2.5.apk",
- "sha256": "5f896b6a069d2fec429a23a62d74430c81d3001c5c00d40d8f84e4aa9313187c",
- "notes": "Message reactions: long-press to like/love. Relay calls fixed."
+ "versionCode": 10260,
+ "versionName": "1.2.6",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.2.6/EVADN-MESSENGER-1.2.6.apk",
+ "sha256": "5ce4907f49bdfb56b8e40c88eef64019eb6d3c2f8b15c70d5a8e51754f7ddbf5",
+ "notes": "Faster call connect + max camera quality."
 }
