@@ -1,7 +1,7 @@
 {
- "versionCode": 10280,
- "versionName": "1.2.8",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.2.8/EVADN-MESSENGER-1.2.8.apk",
- "sha256": "b480b499c6d3fa05aff6be1d719943f214f8af7407b6c955ba64638c5edef8cd",
- "notes": "Tidy chat, bigger bottom nav, profile photos."
+ "versionCode": 10290,
+ "versionName": "1.2.9",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.2.9/EVADN-MESSENGER-1.2.9.apk",
+ "sha256": "19a30a9329afc241551196e68bba41bf8272fa1ca46f9057effad65458c45e89",
+ "notes": "Faster speed/clicks + easy profile photo picker."
 }
