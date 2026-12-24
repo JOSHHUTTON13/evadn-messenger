@@ -1,7 +1,7 @@
 {
- "versionCode": 10390,
- "versionName": "1.3.9",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.3.9/EVADN-MESSENGER-1.3.9.apk",
- "sha256": "a5154ce03cf1560a40545f9ba98570d98c77d8e6dde71862452a112477188124",
- "notes": "Relay fix: re-register on open, less polling, clear diagnostics."
+ "versionCode": 10400,
+ "versionName": "1.4.0",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.0/EVADN-MESSENGER-1.4.0.apk",
+ "sha256": "a1f77a871cbe9ce68522aa47151c00a676f8254fe26f8ec7d7c852a7a076fdf1",
+ "notes": "Stability fix for dropping out after opening."
 }
