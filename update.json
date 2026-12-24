@@ -1,7 +1,7 @@
 {
- "versionCode": 10290,
- "versionName": "1.2.9",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.2.9/EVADN-MESSENGER-1.2.9.apk",
- "sha256": "19a30a9329afc241551196e68bba41bf8272fa1ca46f9057effad65458c45e89",
- "notes": "Faster speed/clicks + easy profile photo picker."
+ "versionCode": 10300,
+ "versionName": "1.3.0",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.3.0/EVADN-MESSENGER-1.3.0.apk",
+ "sha256": "fe7cf5b6e33a898740941532024ed2909f6a0432696da75c86074362a9587e4a",
+ "notes": "Google sign-in sync (needs one-time Firebase setup)."
 }
