@@ -1,7 +1,7 @@
 {
- "versionCode": 10350,
- "versionName": "1.3.5",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.3.5/EVADN-MESSENGER-1.3.5.apk",
- "sha256": "e9a0c6e5c70de9ead05b797d9de79280a5dfd341a245b532fa886f7851f46ac9",
+ "versionCode": 10360,
+ "versionName": "1.3.6",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.3.6/EVADN-MESSENGER-1.3.6.apk",
+ "sha256": "ac1ea45a9c183af9b5d28e5013e49d7978d93100200aedfe38e217b5da0687d0",
  "notes": "Live PTT, Notes, themes, delete, picture viewer."
 }
