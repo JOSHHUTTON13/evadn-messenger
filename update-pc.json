@@ -1,58 +1,58 @@
 {
- "version": "1.1.0",
- "exeName": "EVADN-MESSENGER-PC-1.1.0.exe",
- "size": 70269087,
- "sha256": "4fe52504c727d8892949cd0520a0591d067c58713a6659ab56a0b76485b1fc60",
- "notes": "Tidy chat + profile photos + faster PC (lag/click fix).",
+ "version": "1.1.1",
+ "exeName": "EVADN-MESSENGER-PC-1.1.1.exe",
+ "size": 70270357,
+ "sha256": "97b484f68aed01822f4dca1faeee0ce011b6f07a34d8b5a05ee7fd1b0c574e4b",
+ "notes": "Profile photo remove sync + Android speed parity.",
  "parts": [
   {
-   "name": "EVADN-MESSENGER-PC-1.1.0.exe.part001",
-   "url": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/pc-v1.1.0/EVADN-MESSENGER-PC-1.1.0.exe.part001",
+   "name": "EVADN-MESSENGER-PC-1.1.1.exe.part001",
+   "url": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/pc-v1.1.1/EVADN-MESSENGER-PC-1.1.1.exe.part001",
    "size": 9437184,
-   "sha256": "1be2f86f2c24b5a176e76edde9a0424df3e16b8957635a98034e71bdd0fce476"
+   "sha256": "b61a55c1bb993f113327b7d94a18e9d131fa8e23f105c4a9569c6bee76485f61"
   },
   {
-   "name": "EVADN-MESSENGER-PC-1.1.0.exe.part002",
-   "url": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/pc-v1.1.0/EVADN-MESSENGER-PC-1.1.0.exe.part002",
+   "name": "EVADN-MESSENGER-PC-1.1.1.exe.part002",
+   "url": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/pc-v1.1.1/EVADN-MESSENGER-PC-1.1.1.exe.part002",
    "size": 9437184,
-   "sha256": "396ec5592ea9cc5e4059683f3a6d42c2b98239f611fa5debdfecfae0a8a1dd22"
+   "sha256": "2a3de4bac5243832c027b64a35100f411187c46219f52151363436df052a7321"
   },
   {
-   "name": "EVADN-MESSENGER-PC-1.1.0.exe.part003",
-   "url": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/pc-v1.1.0/EVADN-MESSENGER-PC-1.1.0.exe.part003",
+   "name": "EVADN-MESSENGER-PC-1.1.1.exe.part003",
+   "url": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/pc-v1.1.1/EVADN-MESSENGER-PC-1.1.1.exe.part003",
    "size": 9437184,
-   "sha256": "1444baffa42d13447138f7426465b5e1ecbc7963cdc2830f3e7b510728ee51e8"
+   "sha256": "370b4701ad51b1cff1659768858e31c4a134a8478217221aeb34f91be1dd6665"
   },
   {
-   "name": "EVADN-MESSENGER-PC-1.1.0.exe.part004",
-   "url": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/pc-v1.1.0/EVADN-MESSENGER-PC-1.1.0.exe.part004",
+   "name": "EVADN-MESSENGER-PC-1.1.1.exe.part004",
+   "url": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/pc-v1.1.1/EVADN-MESSENGER-PC-1.1.1.exe.part004",
    "size": 9437184,
-   "sha256": "db761a79a865a80b7e95f942be7b8bb4932c226ffd275ce13ccc0666b3d979d6"
+   "sha256": "9f4d17ee39156380825191c3bb62abcdb1478dc4b564cfd6ce9a07bcb1766c28"
   },
   {
-   "name": "EVADN-MESSENGER-PC-1.1.0.exe.part005",
-   "url": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/pc-v1.1.0/EVADN-MESSENGER-PC-1.1.0.exe.part005",
+   "name": "EVADN-MESSENGER-PC-1.1.1.exe.part005",
+   "url": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/pc-v1.1.1/EVADN-MESSENGER-PC-1.1.1.exe.part005",
    "size": 9437184,
-   "sha256": "b858cc6172e9af039c76954264aa03d1725ca2f74d59a6327c53aef55d77e6d1"
+   "sha256": "b5474af7923c4ea0be88cdcb76132a8ff40715877ceb7008834640ab77f9f7ac"
   },
   {
-   "name": "EVADN-MESSENGER-PC-1.1.0.exe.part006",
-   "url": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/pc-v1.1.0/EVADN-MESSENGER-PC-1.1.0.exe.part006",
+   "name": "EVADN-MESSENGER-PC-1.1.1.exe.part006",
+   "url": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/pc-v1.1.1/EVADN-MESSENGER-PC-1.1.1.exe.part006",
    "size": 9437184,
-   "sha256": "75406ccb52a52cc613b5a6a3fde82c539a5cdd8d827c09d0073e1b7f0f02d810"
+   "sha256": "7766118077640aa2aeedce1b1069962528a889249716b23e132b3dfbe59f3a66"
   },
   {
-   "name": "EVADN-MESSENGER-PC-1.1.0.exe.part007",
-   "url": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/pc-v1.1.0/EVADN-MESSENGER-PC-1.1.0.exe.part007",
+   "name": "EVADN-MESSENGER-PC-1.1.1.exe.part007",
+   "url": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/pc-v1.1.1/EVADN-MESSENGER-PC-1.1.1.exe.part007",
    "size": 9437184,
-   "sha256": "87105fc45f24c803ec588b32547de21172c8718f61670ce12fe92129f089bb29"
+   "sha256": "ce9aebc9708c9d5e0b771bddab3fa8725d84b82205257f425f4a12ad7c4ce6c5"
   },
   {
-   "name": "EVADN-MESSENGER-PC-1.1.0.exe.part008",
-   "url": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/pc-v1.1.0/EVADN-MESSENGER-PC-1.1.0.exe.part008",
-   "size": 4208799,
-   "sha256": "d226403fa56020c7e84ef5a6f304758306cebc91b37ded18aa019ab11dcd9ef2"
+   "name": "EVADN-MESSENGER-PC-1.1.1.exe.part008",
+   "url": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/pc-v1.1.1/EVADN-MESSENGER-PC-1.1.1.exe.part008",
+   "size": 4210069,
+   "sha256": "02548922a06c4b6fdf8f308717f2bffefb74251ef9dd9e31bac4d29525c52b4a"
   }
  ],
- "setupUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/pc-v1.1.0/EVADN-PC-Setup.exe"
+ "setupUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/pc-v1.1.1/EVADN-PC-Setup.exe"
 }
