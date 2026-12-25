@@ -1,7 +1,7 @@
 {
- "versionCode": 10420,
- "versionName": "1.4.2",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.2/EVADN-MESSENGER-1.4.2.apk",
- "sha256": "c82fd67adb2df7d4cd54015cb8f2e9b25d71c5259c5de6c9aa68ead6b7b448b2",
- "notes": "Call fix: duplicate Accept/Decline and black relay video."
+ "versionCode": 10430,
+ "versionName": "1.4.3",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.3/EVADN-MESSENGER-1.4.3.apk",
+ "sha256": "8008279236a525b5417804baeb99ed95ea816734d5a746f61774b25f0814d37f",
+ "notes": "Call fix: relay credentials awaited before call setup, host candidate flood filtered, relay retry no longer stuck checking."
 }
