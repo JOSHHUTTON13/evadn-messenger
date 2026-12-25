@@ -1,6 +1,6 @@
 {
- "versionCode": 10410,
- "versionName": "1.4.1",
+ "versionCode": 10420,
+ "versionName": "1.4.2",
  "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.2/EVADN-MESSENGER-1.4.2.apk",
  "sha256": "c82fd67adb2df7d4cd54015cb8f2e9b25d71c5259c5de6c9aa68ead6b7b448b2",
  "notes": "Call fix: duplicate Accept/Decline and black relay video."
