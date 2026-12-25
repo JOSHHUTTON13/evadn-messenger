@@ -1,7 +1,7 @@
 {
- "versionCode": 10480,
- "versionName": "1.4.8",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.8/EVADN-MESSENGER-1.4.8.apk",
- "sha256": "004a03c315517c07fb810dad51960595bda923fe7eafc87d29a0cb1ec82c645b",
- "notes": "Rotation disabled: EVADN stays portrait on every screen now. Always-live relay unchanged."
+ "versionCode": 10490,
+ "versionName": "1.4.9",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.9/EVADN-MESSENGER-1.4.9.apk",
+ "sha256": "2466a2cd0ed757b1d8b871e2a9b24545b8be55a3801392545700842258816678",
+ "notes": "Story fix: your story photo sits inside the circle now, note pill centred. Portrait lock and always-live relay unchanged."
 }
