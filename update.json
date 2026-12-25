@@ -1,7 +1,7 @@
 {
- "versionCode": 10430,
- "versionName": "1.4.3",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.3/EVADN-MESSENGER-1.4.3.apk",
- "sha256": "8008279236a525b5417804baeb99ed95ea816734d5a746f61774b25f0814d37f",
- "notes": "Call fix: relay credentials awaited before call setup, host candidate flood filtered, relay retry no longer stuck checking."
+ "versionCode": 10440,
+ "versionName": "1.4.4",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.4/EVADN-MESSENGER-1.4.4.apk",
+ "sha256": "a11ce4becd402e13c5873ad6bb4fbd9bbd1e57b0d24404d0c9bb875f6b429252",
+ "notes": "Green online dot everywhere, fully automatic live presence and push, Test push hidden in Advanced diagnostics."
 }
