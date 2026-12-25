@@ -1,7 +1,7 @@
 {
- "versionCode": 10440,
- "versionName": "1.4.4",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.4/EVADN-MESSENGER-1.4.4.apk",
- "sha256": "a11ce4becd402e13c5873ad6bb4fbd9bbd1e57b0d24404d0c9bb875f6b429252",
- "notes": "Green online dot everywhere, fully automatic live presence and push, Test push hidden in Advanced diagnostics."
+ "versionCode": 10450,
+ "versionName": "1.4.5",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.5/EVADN-MESSENGER-1.4.5.apk",
+ "sha256": "042d010ca4cfe241164a1879a735a3dcc4ded0d74f6f48ad3e889d2944ea989d",
+ "notes": "Username search: claim your @username in Profile, find people by username in Add contact. Request only - they must accept before messaging or calling."
 }
