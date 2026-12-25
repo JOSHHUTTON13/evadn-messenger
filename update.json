@@ -1,7 +1,7 @@
 {
  "versionCode": 10410,
  "versionName": "1.4.1",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.1/EVADN-MESSENGER-1.4.1.apk",
- "sha256": "d5df2479d6e6b29c163ba4ecc8823dd2615cc44a0f93928bce558d49004b6655",
- "notes": "Dropout fix: removed warm-up peer disposing in WebRTC callback."
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.2/EVADN-MESSENGER-1.4.2.apk",
+ "sha256": "c82fd67adb2df7d4cd54015cb8f2e9b25d71c5259c5de6c9aa68ead6b7b448b2",
+ "notes": "Call fix: duplicate Accept/Decline and black relay video."
 }
