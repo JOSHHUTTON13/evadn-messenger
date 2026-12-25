@@ -1,7 +1,7 @@
 {
- "versionCode": 10460,
- "versionName": "1.4.6",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.6/EVADN-MESSENGER-1.4.6.apk",
- "sha256": "b1e29fdb32b5dc229f43af532c9ab04088e05807cf22d10d3a44b1c7400fd61c",
- "notes": "Fix: the username search box in Add contact is now visible - Type their username above the Search button. Request only - they must accept before messaging or calling."
+ "versionCode": 10470,
+ "versionName": "1.4.7",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.7/EVADN-MESSENGER-1.4.7.apk",
+ "sha256": "4ab4999a5a229540a3e7c5aa208230fd4fcea7634c6391db9fec594b65a21cc3",
+ "notes": "Always live: relay stays operating in background, restarts on boot/unlock/update, fast reconnect, TURN ready before calls, no waiting to connect. Allow unrestricted battery when asked."
 }
