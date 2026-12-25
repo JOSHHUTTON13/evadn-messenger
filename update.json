@@ -1,7 +1,7 @@
 {
- "versionCode": 10470,
- "versionName": "1.4.7",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.7/EVADN-MESSENGER-1.4.7.apk",
- "sha256": "4ab4999a5a229540a3e7c5aa208230fd4fcea7634c6391db9fec594b65a21cc3",
- "notes": "Always live: relay stays operating in background, restarts on boot/unlock/update, fast reconnect, TURN ready before calls, no waiting to connect. Allow unrestricted battery when asked."
+ "versionCode": 10480,
+ "versionName": "1.4.8",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.8/EVADN-MESSENGER-1.4.8.apk",
+ "sha256": "004a03c315517c07fb810dad51960595bda923fe7eafc87d29a0cb1ec82c645b",
+ "notes": "Rotation disabled: EVADN stays portrait on every screen now. Always-live relay unchanged."
 }
