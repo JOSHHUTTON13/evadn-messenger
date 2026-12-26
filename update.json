@@ -1,7 +1,7 @@
 {
- "versionCode": 104120,
- "versionName": "1.4.12",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.12/EVADN-MESSENGER-1.4.12.apk",
- "sha256": "e8d0151dd8b1b271ceabe561d4d3b079cc7d9bdb7d54c542a185a29f5156ce67",
- "notes": "Fullscreen video calls with tidy round icon controls. Incoming Answer opens the app and connects first tap \u2014 no going back in, no recall. PiP fixed."
+ "versionCode": 104130,
+ "versionName": "1.4.13",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.13/EVADN-MESSENGER-1.4.13.apk",
+ "sha256": "c5885f7052ed400969256b6ca7283d984ec4f86a4784f8197830987b6abf7a12",
+ "notes": "Battery fix: adaptive power keeps always-live calls/messages instant while cutting idle drain hard \u2014 no permanent wakelock, far fewer pings/presence/polls."
 }
