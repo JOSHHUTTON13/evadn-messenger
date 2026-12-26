@@ -1,7 +1,7 @@
 {
- "versionCode": 104110,
- "versionName": "1.4.11",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.11/EVADN-MESSENGER-1.4.11.apk",
- "sha256": "f79138896600939959eb3b55039d1c58f30711d894c4cbab83c456570107b58d",
- "notes": "Cross-IP call fix: caller now applies the other phone's ICE candidates (relay paths actually pair-check). ICE resend, name/version sync, relay self-test in Advanced diagnostics."
+ "versionCode": 104120,
+ "versionName": "1.4.12",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.12/EVADN-MESSENGER-1.4.12.apk",
+ "sha256": "e8d0151dd8b1b271ceabe561d4d3b079cc7d9bdb7d54c542a185a29f5156ce67",
+ "notes": "Fullscreen video calls with tidy round icon controls. Incoming Answer opens the app and connects first tap \u2014 no going back in, no recall. PiP fixed."
 }
