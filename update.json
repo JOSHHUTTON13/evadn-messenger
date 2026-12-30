@@ -1,7 +1,7 @@
 {
- "versionCode": 104180,
- "versionName": "1.4.18",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.18/EVADN-MESSENGER-1.4.18.apk",
- "sha256": "35d63fe5b4f3623409f06e8dc41fe0091e195a9351b6ceeb7ccdf9cadb84b4d9",
- "notes": "Chat message field now grows taller as you type, up to 15 lines, then scrolls inside. Video player controls sit fully above Android nav bar, top bar below status bar. Gallery grid and collapsing composer kept. Battery fixes kept."
+ "versionCode": 104190,
+ "versionName": "1.4.19",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.19/EVADN-MESSENGER-1.4.19.apk",
+ "sha256": "4623a4d71f02170e9a6ed9a67203c83902ec55029b99a377338f214efa6ba3ad",
+ "notes": "Gallery thumbnails fixed: real photo and video-frame thumbnails load first for tiles on screen, with All / Photos / Videos filters so pictures show even in a video-heavy library. Fast scrolling, duration badges, 15-line composer and battery fixes kept."
 }
