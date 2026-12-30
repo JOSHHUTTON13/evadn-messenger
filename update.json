@@ -1,7 +1,7 @@
 {
- "versionCode": 105000,
- "versionName": "1.5.0",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.5.0/EVADN-MESSENGER-1.5.0.apk",
- "sha256": "ff34db041516390ea72d6f1c94b8b4887b71be7be04b00d19b950ada0df7f1e7",
- "notes": "EVADN Social v1 (Bebo Party): friends-only feed with text/photo/video posts, likes and comments; social profile with cover, circle profile photo on the left, bio/location/interests and Posts/Photos/Videos/About tabs; Bebo-style Skin Editor with presets, colours/gradient, frame, stickers, font, opacity/blur/darken, live preview and import your own image as a skin with position/scale. Friends see your skin and posts through the relay, signed identity, contacts only, no public feed. Messenger chats, calls, gallery, composer, video and battery fixes kept."
+ "versionCode": 106000,
+ "versionName": "1.6.0",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.6.0/BEEBOOK-1.6.0.apk",
+ "sha256": "1b0ea5b0d250144d0485362f6eabbcbb7721316c33c05a06c5d4bccd9e000399",
+ "notes": "BEEBOOK v1.6.0: EVADN MESSENGER is now BEEBOOK. Cute bee logo and mascot, bee adaptive icon and splash, app opens straight to your polished social profile home (circle profile photo on the left, Bebo Party skin, cover, stats, mates strip, Posts/Photos/Videos/About, create post, friends feed). Bottom nav Feed/Profile/Chats/Stories/Alerts with messenger chats, calls, stories and alerts preserved inside. Skin Editor and import-your-own-image skin kept. Same package, signing, contacts, history and relay, so it installs over the top with no loss. Friends only, no public feed, ads or marketplace."
 }
