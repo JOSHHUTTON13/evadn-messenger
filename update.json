@@ -1,7 +1,7 @@
 {
- "versionCode": 108000,
- "versionName": "1.8.0",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.8.0/BEEBOOK-1.8.0.apk",
- "sha256": "c185976027b3ada61f70c334455b9bc6ee4d21e5c69ef4f53f476c04ae077dc5",
- "notes": "BEEBOOK v1.8.0 premium redo: dark Garage Green bottom-sheet menus (no grey dialogs), polished Home/Profile/Market/Reels/Friends/Alerts/Chats/Search/Create/Skin Editor, prominent cover photo with on-cover Edit button + position slider, circle profile photo left, OG skin profile modules (Welcome, About me, Interests, Friends grid, Featured, Profile song, Wall), Hive skins editor with import image, Party Pop preset. All functions preserved: messenger/calls/gallery/video/marketplace/battery/update options/contacts/history. Same package/signing, installs over the top."
+ "versionCode": 109000,
+ "versionName": "1.9.0",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.9.0/BEEBOOK-1.9.0.apk",
+ "sha256": "1817ab0d44d6f8897c3c93aa672c51a93f9e2bd44ec38cffd62403bbd960e179",
+ "notes": "BEEBOOK v1.9.0 premium realistic redo: applying a skin now re-skins the WHOLE app instantly - main account, Home, Profile, Chats, Market, Reels, Friends, Alerts, Search, Create, menus, top bar and bottom nav - and syncs to friends. Rich original art: realistic aggressive bee mascot, preset skin backdrops (Garage Green, Party Pop, Electric Blue, Sunset Strip, Midnight), default cover art, glass cards, gradients and shadows. Imported image skins become the background everywhere with opacity/blur/darken/position honoured. Cover photo, circle profile photo left, OG profile modules kept. All functions preserved: messenger/calls/gallery/video/marketplace/battery/update options/contacts/history. Same package/signing, installs over the top, do not uninstall."
 }
