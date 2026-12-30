@@ -1,7 +1,7 @@
 {
- "versionCode": 104210,
- "versionName": "1.4.21",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.21/EVADN-MESSENGER-1.4.21.apk",
- "sha256": "2ac1ac51c644382439ddc9eb57b92ad111d6cf59962ab67813de6dd8fa92a423",
- "notes": "Widescreen video fullscreen goes sideways: small bottom-right fullscreen button in gallery preview and chat video player, tap rotates landscape immersive, tap again or Back returns portrait, playback position and play/pause kept, Send button never covered. Facebook-style image zoom: pinch, double-tap zoom/reset, drag pan with clamped edges on sent/received pictures and gallery preview. Gallery, 15-line composer and battery fixes kept."
+ "versionCode": 105000,
+ "versionName": "1.5.0",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.5.0/EVADN-MESSENGER-1.5.0.apk",
+ "sha256": "ff34db041516390ea72d6f1c94b8b4887b71be7be04b00d19b950ada0df7f1e7",
+ "notes": "EVADN Social v1 (Bebo Party): friends-only feed with text/photo/video posts, likes and comments; social profile with cover, circle profile photo on the left, bio/location/interests and Posts/Photos/Videos/About tabs; Bebo-style Skin Editor with presets, colours/gradient, frame, stickers, font, opacity/blur/darken, live preview and import your own image as a skin with position/scale. Friends see your skin and posts through the relay, signed identity, contacts only, no public feed. Messenger chats, calls, gallery, composer, video and battery fixes kept."
 }
