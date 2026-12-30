@@ -1,7 +1,7 @@
 {
- "versionCode": 104190,
- "versionName": "1.4.19",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.19/EVADN-MESSENGER-1.4.19.apk",
- "sha256": "4623a4d71f02170e9a6ed9a67203c83902ec55029b99a377338f214efa6ba3ad",
- "notes": "Gallery thumbnails fixed: real photo and video-frame thumbnails load first for tiles on screen, with All / Photos / Videos filters so pictures show even in a video-heavy library. Fast scrolling, duration badges, 15-line composer and battery fixes kept."
+ "versionCode": 104200,
+ "versionName": "1.4.20",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.20/EVADN-MESSENGER-1.4.20.apk",
+ "sha256": "97a4feb2a3e47f9ed89a9512832fc69ba4f3eb851399fc272a996180435cf206",
+ "notes": "Gallery ordering and camera roll fixed: newest added/modified first (fresh screenshot lands at the top), whole library loads instead of stopping at 2500, Camera / Screenshots / Downloads / Other album chips, gallery refreshes on open and when new photos arrive, clear Allow all prompt if access is limited. Thumbnails, video player, 15-line composer and battery fixes kept."
 }
