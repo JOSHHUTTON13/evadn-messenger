@@ -1,7 +1,7 @@
 {
- "versionCode": 106030,
- "versionName": "1.6.3",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.6.3/BEEBOOK-1.6.3.apk",
- "sha256": "0dd28b05389722582c9a4575fe2f1b87074ba675277c80b4539425f6f0d0fceb",
- "notes": "BEEBOOK v1.6.3: familiar Facebook-style layout Josh circled \u2014 top-left hamburger menu, top-right create + search + messenger icons, bottom nav Home / Reels / Friends / Marketplace / Notifications / Profile avatar. Reels shows mates videos, Friends opens mates/people, Marketplace is friends-only listings (sell form with optional photo, message seller) on the existing relay, Search finds mates and posts. Includes v1.6.2 Profile Garage Green fix (old Bebo relay skin no longer beats green Feed; custom/imported skins preserved, Apply Garage Green button). Update options unchanged. Same package/signing/contacts/history, installs over the top."
+ "versionCode": 107000,
+ "versionName": "1.7.0",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.7.0/BEEBOOK-1.7.0.apk",
+ "sha256": "28cf66b82ac56a448ea575de3b67e12903acc407efd06ecb0abfc1bb31f9caf7",
+ "notes": "BEEBOOK v1.7.0 premium UI redo: compact 60dp top bar everywhere (hamburger + aggressive bee + BEEBOOK horizontal + create/search/chat fixed 40dp circles; vertical-letters bug impossible, tagline one line, refresh in menu), Garage Green premium cards/pills/typography, tidy 64dp bottom nav Home/Reels/Friends/Market/Alerts/Profile avatar, polished Home/Profile/Reels/Friends/Market/Alerts/Chats/Search/Menu/Create/Skin Editor, circle profile photo left, single-line names/titles, consistent spacing/insets. All functions preserved: skins/import image, marketplace, messenger/calls/gallery/composer/video, battery fixes, update options, contacts/history. Same package/signing, installs over the top."
 }
