@@ -1,7 +1,7 @@
 {
- "versionCode": 104160,
- "versionName": "1.4.16",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.16/EVADN-MESSENGER-1.4.16.apk",
- "sha256": "e29a8e1c55ae345f1fd6af662103b0b138a9fe146d7bc8c5119897ce55126be6",
- "notes": "Tidy video player controls: compact control bar instead of giant Pause button. Gallery button now picks and sends videos from phone as well as photos. Battery fixes kept."
+ "versionCode": 104170,
+ "versionName": "1.4.17",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.17/EVADN-MESSENGER-1.4.17.apk",
+ "sha256": "ddd83d9447b1c41743ed7c5de3fc1facd3ada389c92c30d585259561d0b32362",
+ "notes": "Gallery button opens EVADN Photos + Videos grid directly like Facebook: newest first, thumbnails, video duration badges, tap preview and send. Chat composer collapses left icons to > while typing so message field widens. Battery fixes kept."
 }
