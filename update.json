@@ -1,7 +1,7 @@
 {
- "versionCode": 107010,
- "versionName": "1.7.1",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.7.1/BEEBOOK-1.7.1.apk",
- "sha256": "45f89de0342496bdab047d02d48ec5f1f95c8bbc4e366422eb76e90646133cd3",
- "notes": "BEEBOOK v1.7.1 premium UI redo (supersedes 1.7.0 audit fixes): compact 60dp top bar everywhere (hamburger + aggressive bee + BEEBOOK horizontal + create/search/chat fixed 40dp circles; vertical-letters bug impossible, real chrome width maths, tagline one line, refresh in menu), Garage Green premium cards/pills/typography, tidy 64dp bottom nav Home/Reels/Friends/Market/Alerts/Profile avatar, polished Home/Profile/Reels/Friends/Market/Alerts/Chats/Search/Menu/Create/Skin Editor, circle profile photo left, single-line names/titles, gallery insets + scrolling filter chips, narrow-screen media sizing, consistent spacing/insets. All functions preserved: skins/import image, marketplace, messenger/calls/gallery/composer 15-line/video, battery fixes, update options, contacts/history. Same package/signing, installs over the top."
+ "versionCode": 108000,
+ "versionName": "1.8.0",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.8.0/BEEBOOK-1.8.0.apk",
+ "sha256": "c185976027b3ada61f70c334455b9bc6ee4d21e5c69ef4f53f476c04ae077dc5",
+ "notes": "BEEBOOK v1.8.0 premium redo: dark Garage Green bottom-sheet menus (no grey dialogs), polished Home/Profile/Market/Reels/Friends/Alerts/Chats/Search/Create/Skin Editor, prominent cover photo with on-cover Edit button + position slider, circle profile photo left, OG skin profile modules (Welcome, About me, Interests, Friends grid, Featured, Profile song, Wall), Hive skins editor with import image, Party Pop preset. All functions preserved: messenger/calls/gallery/video/marketplace/battery/update options/contacts/history. Same package/signing, installs over the top."
 }
