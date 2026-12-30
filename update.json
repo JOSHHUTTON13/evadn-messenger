@@ -1,7 +1,7 @@
 {
- "versionCode": 106020,
- "versionName": "1.6.2",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.6.2/BEEBOOK-1.6.2.apk",
- "sha256": "70428763bf4019daecdadcbd4548802edfd18e74fd91684626a93b62dc68110d",
- "notes": "BEEBOOK v1.6.2: Profile page now Garage Green like Feed. The old Bebo Party default skin saved on the relay no longer beats the green local skin \u2014 profile header, cover, background and buttons migrate to Garage Green and re-sync. Imported image skins and custom skins are preserved; a clear Apply Garage Green button shows on your profile if a custom skin is selected. Update options unchanged. Same package/signing/contacts/history, installs over the top."
+ "versionCode": 106030,
+ "versionName": "1.6.3",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.6.3/BEEBOOK-1.6.3.apk",
+ "sha256": "0dd28b05389722582c9a4575fe2f1b87074ba675277c80b4539425f6f0d0fceb",
+ "notes": "BEEBOOK v1.6.3: familiar Facebook-style layout Josh circled \u2014 top-left hamburger menu, top-right create + search + messenger icons, bottom nav Home / Reels / Friends / Marketplace / Notifications / Profile avatar. Reels shows mates videos, Friends opens mates/people, Marketplace is friends-only listings (sell form with optional photo, message seller) on the existing relay, Search finds mates and posts. Includes v1.6.2 Profile Garage Green fix (old Bebo relay skin no longer beats green Feed; custom/imported skins preserved, Apply Garage Green button). Update options unchanged. Same package/signing/contacts/history, installs over the top."
 }
