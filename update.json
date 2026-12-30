@@ -1,7 +1,7 @@
 {
- "versionCode": 106010,
- "versionName": "1.6.1",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.6.1/BEEBOOK-1.6.1.apk",
- "sha256": "0ab9bb1dd0c001bc28b4a78c08e87116a31de4c50d3ba19ea05a3705f90cfa9d",
- "notes": "BEEBOOK v1.6.1: Garage Green look from Josh photo is now the default skin/profile/feed theme (dark green gradient, bright green accents, dark cards, circle profile photo left). Bee redesigned tougher and more aggressive: sharp swept wings, spiked antennae, angry brows, green slit eyes, gritted fangs, claw arms and barbed stinger in Garage Green/black/yellow across icon, mascot and splash. Skin Editor, import-your-own-image skin and all presets including Bebo Party still available; an existing custom skin is not overwritten, only the untouched old Bebo Party default migrates to Garage Green. Same package/signing/contacts/history, installs over the top."
+ "versionCode": 106020,
+ "versionName": "1.6.2",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.6.2/BEEBOOK-1.6.2.apk",
+ "sha256": "70428763bf4019daecdadcbd4548802edfd18e74fd91684626a93b62dc68110d",
+ "notes": "BEEBOOK v1.6.2: Profile page now Garage Green like Feed. The old Bebo Party default skin saved on the relay no longer beats the green local skin \u2014 profile header, cover, background and buttons migrate to Garage Green and re-sync. Imported image skins and custom skins are preserved; a clear Apply Garage Green button shows on your profile if a custom skin is selected. Update options unchanged. Same package/signing/contacts/history, installs over the top."
 }
