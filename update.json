@@ -1,7 +1,7 @@
 {
- "versionCode": 104140,
- "versionName": "1.4.14",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.14/EVADN-MESSENGER-1.4.14.apk",
- "sha256": "c795228e5ec3c99adb3aba4d58f850a66bc7da1ea00f3a2d24422b82a6e1e827",
- "notes": "Critical battery fix: circuit breakers for reconnect/peer retry loops, no all-contact preconnect, background/charging no longer counts as active, far fewer background rounds. Always-live instant calls/messages kept."
+ "versionCode": 104150,
+ "versionName": "1.4.15",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.4.15/EVADN-MESSENGER-1.4.15.apk",
+ "sha256": "64355d76706b0c2252b8b047ad4e1878b4549aa9f7a10a6b25eb91808bb402c4",
+ "notes": "In-chat video player: sent/received videos show thumbnail, duration and tap-to-play inside EVADN with play/pause, seek and fullscreen. Battery fixes from v1.4.14 kept."
 }
