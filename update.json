@@ -1,7 +1,7 @@
 {
- "versionCode": 203000,
- "versionName": "2.3.0",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.3.0/BEEBOOK-2.3.0.apk",
- "sha256": "c2254dfefa30986bb3ba366c7f117a8fcddc8693402308ffb5db96d147c4c305",
- "notes": "BEEBOOK v2.3.0: forgot password + first-download welcome. Fresh installs open with Sign in / Create account / Skip as guest (existing identity never locked out). Forgot password emails a one-use 30-minute reset link (hashed token, rate-limited, sessions revoked on reset) opening the reset page or the app deep link; backup is kept via server-assisted recovery wrap, stated plainly in the app. Email sender must be switched on first (Resend API key or Cloudflare Email on a verified domain) \u2014 until then the app/relay say so plainly and no email is faked. Password never leaves the phone or is stored. All functions/contacts/history preserved, same package/signing, installs over the top, do not uninstall."
+ "versionCode": 204000,
+ "versionName": "2.4.0",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.4.0/BEEBOOK-2.4.0.apk",
+ "sha256": "3975f231f57acc8d8fc272a9801cd106abe85bdd1e4f2d420c73d87f1189b3d6",
+ "notes": "BEEBOOK v2.4.0: Continue with Facebook. Welcome screen and account card gain official Meta OAuth sign-in (browser dialog, PKCE, relay exchanges code and verifies with debug_token + appsecret_proof server-side; Facebook token discarded, only a hash of the app-scoped id stored). New Facebook users get an account with this phone backed up encrypted, optional Facebook name/photo import; returning users restore/merge; existing email accounts are never auto-merged on email match \u2014 log in first, then Link Facebook. Link/unlink, set email+password on Facebook accounts, sessions revoked on unlink/delete. IMPORTANT: Facebook sign-in needs Josh's Meta app first (Facebook Login product, redirect URI https://evadn-push.vapestationnz.workers.dev/account/facebook/callback, FACEBOOK_APP_ID/FACEBOOK_APP_SECRET relay secrets \u2014 see FACEBOOK-LOGIN-SETUP.md). Until then the button says exactly that; no fake login. All functions/contacts/history preserved, same package/signing, installs over the top, do not uninstall."
 }
