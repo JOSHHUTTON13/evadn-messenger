@@ -1,7 +1,7 @@
 {
- "versionCode": 109020,
- "versionName": "1.9.2",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.9.2/BEEBOOK-1.9.2.apk",
- "sha256": "9dfe03b5a6c49a23c899dc83bd9a9ca7dfdf37dca5448ca8cd454e398630ab92",
- "notes": "BEEBOOK v1.9.2 video upload fix: picked social videos over the 8 MB relay cap now auto-shrink on the phone (MediaCodec H.264/AAC transcode, resolution/bitrate sized to fit, progress bar, cancel, retry smaller if still over, tap to preview the shrunk video) instead of a dead-end too-big error. Original video untouched. Premium skin, people search and all functions preserved. Same package/signing, installs over the top, do not uninstall."
+ "versionCode": 109030,
+ "versionName": "1.9.3",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.9.3/BEEBOOK-1.9.3.apk",
+ "sha256": "97f216e8fa8c7ebf0c72f593383072d168dfa77590bbef842a624554065e59c1",
+ "notes": "BEEBOOK v1.9.3 mate profile fix: a loaded profile no longer disappears when a background refresh fails. Last-good profile/posts are retained, stale refresh replies are ignored, exact refresh banner/toast shows while the profile stays, quiet retries run, scroll position stays stable, and No BEEBOOK profile yet only shows on a first load that truly 404s. All functions preserved. Same package/signing, installs over the top, do not uninstall."
 }
