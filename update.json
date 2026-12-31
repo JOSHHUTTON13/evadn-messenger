@@ -1,7 +1,7 @@
 {
- "versionCode": 204000,
- "versionName": "2.4.0",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.4.0/BEEBOOK-2.4.0.apk",
- "sha256": "3975f231f57acc8d8fc272a9801cd106abe85bdd1e4f2d420c73d87f1189b3d6",
- "notes": "BEEBOOK v2.4.0: Continue with Facebook. Welcome screen and account card gain official Meta OAuth sign-in (browser dialog, PKCE, relay exchanges code and verifies with debug_token + appsecret_proof server-side; Facebook token discarded, only a hash of the app-scoped id stored). New Facebook users get an account with this phone backed up encrypted, optional Facebook name/photo import; returning users restore/merge; existing email accounts are never auto-merged on email match \u2014 log in first, then Link Facebook. Link/unlink, set email+password on Facebook accounts, sessions revoked on unlink/delete. IMPORTANT: Facebook sign-in needs Josh's Meta app first (Facebook Login product, redirect URI https://evadn-push.vapestationnz.workers.dev/account/facebook/callback, FACEBOOK_APP_ID/FACEBOOK_APP_SECRET relay secrets \u2014 see FACEBOOK-LOGIN-SETUP.md). Until then the button says exactly that; no fake login. All functions/contacts/history preserved, same package/signing, installs over the top, do not uninstall."
+ "versionCode": 204010,
+ "versionName": "2.4.1",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.4.1/BEEBOOK-2.4.1.apk",
+ "sha256": "e799905f92e701e66f1e5f5009470dfc531480f29f9eaf83943bc78f7115521d",
+ "notes": "BEEBOOK v2.4.1: Meta/Facebook sign-in parked for now \u2014 Continue with Facebook and Link Facebook buttons stay hidden until the relay reports Facebook configured (new /account/config check, cached on phone, reveals live when switched on; backend OAuth code kept). Email + password is the front door: welcome screen and account card lead with Sign in (email + password), then Create account, then Skip guest. Unlink Facebook still shows if already linked. All functions/contacts/history preserved, same package/signing, installs over the top, do not uninstall."
 }
