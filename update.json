@@ -1,7 +1,7 @@
 {
- "versionCode": 200000,
- "versionName": "2.0.0",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.0.0/BEEBOOK-2.0.0.apk",
- "sha256": "c6d5eabf90aaa2fe7f776c1560c56f938c4567fb4046493658142a0fe3d75df0",
- "notes": "BEEBOOK v2.0.0 refined modern redesign: slimmer top/bottom nav, refined typography, subtle glass, soft shadows, smaller radii/buttons, neat spacing and modern icons across Home/Profile/Reels/Friends/Market/Alerts/Chats/Search/Menu/Create/Skin/Add mate. Skin applies globally; cover, circle profile photo left and tidy OG modules kept. Deeper mate-profile fix: empty/thin/stale delayed replies, queue flushes, bare intents and poisoned cache can never replace a loaded profile (TheMrMikey scenario). All functions/contacts/history preserved. Same package/signing, installs over the top, do not uninstall."
+ "versionCode": 201000,
+ "versionName": "2.1.0",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.1.0/BEEBOOK-2.1.0.apk",
+ "sha256": "b261c3ec308b29caf9679aad808bf77426f8a039be3b9cf43c97cb52392d9eee",
+ "notes": "BEEBOOK v2.1.0: refined icon tiles replace chunky green circles app-wide (menu/top bar/close/badge, fine glyphs, subtle glass, skin-tinted; avatars/swatches stay round). Share the Love: 4 loves a day to give, max 1 per profile per day, resets NZ midnight, profile shows love count + exact remaining, Give love + Share profile on mate profiles and people preview/search, friends-or-discoverable only, relay-counted signed allowance. Refined modern design, profile-disappearing fix, global skins, cover/circle-left/OG modules and all functions/contacts/history preserved. Same package/signing, installs over the top, do not uninstall."
 }
