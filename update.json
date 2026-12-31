@@ -1,7 +1,7 @@
 {
- "versionCode": 201020,
- "versionName": "2.1.2",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.1.2/BEEBOOK-2.1.2.apk",
- "sha256": "2666bc8006b6c5e000e1c44497b679e1ed15e08cf1a0b4c49acf89c7f6fc487a",
- "notes": "BEEBOOK v2.1.2: edit your own post comments with a premium save/cancel sheet and Edited marker/time; signed author-only relay edit so mates see the update and nobody else can edit your comment. Friends/search/feed/comments name and photo taps open that mate's BEEBOOK profile, with a clear Message button/icon for chat. Profile gallery: Albums / All media / Photos / Videos grid including Profile & cover and month albums, tap for swipe + pinch-zoom viewer, Add photos/video on your own profile, mate galleries friends-only. Custom skin lock-in and all functions/contacts/history preserved, same package/signing, installs over the top, do not uninstall."
+ "versionCode": 201030,
+ "versionName": "2.1.3",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.1.3/BEEBOOK-2.1.3.apk",
+ "sha256": "6a0a04f0a1a0fc74842a31855e926353d4e27097a06bd94251314099bd94bb21",
+ "notes": "BEEBOOK v2.1.3: Friends list restored to the neat previous row \u2014 avatar left, name, @username, online status and unread visible, with a small Message pill on the right instead of the giant full-width bar that hid names. Tap name/avatar/row for their profile, Message for chat. Chats and people-search rows audited for the same squeeze. Edit comments, profile gallery, Share the Love, custom skin lock-in and all functions/contacts/history preserved, same package/signing, installs over the top, do not uninstall."
 }
