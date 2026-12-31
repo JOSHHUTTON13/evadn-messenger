@@ -1,7 +1,7 @@
 {
- "versionCode": 109010,
- "versionName": "1.9.1",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.9.1/BEEBOOK-1.9.1.apk",
- "sha256": "a5edbb19d25c26aa357f8adfe171d5eb43580666d6fa9b620a005e835836297b",
- "notes": "BEEBOOK v1.9.1 people search upgrade: search by real name with a space (Josh Hutton) or @username, everyone matching shows with profile photo, name and @username so same-name people can be told apart. Tap a person to view their profile preview (cover, photo, bio, location, interests, friend count) before sending a friend request. Partial name and username search, case/@/underscore normalisation. Premium skin-aware Add a mate sheet, no grey dialog. Relay directory search/preview signed and discoverable-only. All functions preserved. Same package/signing, installs over the top, do not uninstall."
+ "versionCode": 109020,
+ "versionName": "1.9.2",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.9.2/BEEBOOK-1.9.2.apk",
+ "sha256": "9dfe03b5a6c49a23c899dc83bd9a9ca7dfdf37dca5448ca8cd454e398630ab92",
+ "notes": "BEEBOOK v1.9.2 video upload fix: picked social videos over the 8 MB relay cap now auto-shrink on the phone (MediaCodec H.264/AAC transcode, resolution/bitrate sized to fit, progress bar, cancel, retry smaller if still over, tap to preview the shrunk video) instead of a dead-end too-big error. Original video untouched. Premium skin, people search and all functions preserved. Same package/signing, installs over the top, do not uninstall."
 }
