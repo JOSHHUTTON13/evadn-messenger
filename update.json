@@ -1,7 +1,7 @@
 {
- "versionCode": 201030,
- "versionName": "2.1.3",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.1.3/BEEBOOK-2.1.3.apk",
- "sha256": "6a0a04f0a1a0fc74842a31855e926353d4e27097a06bd94251314099bd94bb21",
- "notes": "BEEBOOK v2.1.3: Friends list restored to the neat previous row \u2014 avatar left, name, @username, online status and unread visible, with a small Message pill on the right instead of the giant full-width bar that hid names. Tap name/avatar/row for their profile, Message for chat. Chats and people-search rows audited for the same squeeze. Edit comments, profile gallery, Share the Love, custom skin lock-in and all functions/contacts/history preserved, same package/signing, installs over the top, do not uninstall."
+ "versionCode": 202000,
+ "versionName": "2.2.0",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.2.0/BEEBOOK-2.2.0.apk",
+ "sha256": "f58315cec42ece7da4ca2c7336ad354273587f4db5560645c6f6ff894d427613",
+ "notes": "BEEBOOK v2.2.0: account login \u2014 save an email + password login. Create account links this phone exactly as it is (identity code/keys, mates, chats, profile, skin, username) and backs it up encrypted on the relay; log in on a new phone to restore it all (merged, nothing deleted). Password never leaves the phone and is never stored: the relay holds only a salted hash of a login proof plus ciphertext it cannot read. Change password, log out, delete account, auto-backup every 6h. No email verification and no forgot-password reset \u2014 stated plainly in the app. All functions/contacts/history preserved, same package/signing, installs over the top, do not uninstall."
 }
