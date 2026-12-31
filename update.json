@@ -1,7 +1,7 @@
 {
- "versionCode": 109000,
- "versionName": "1.9.0",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.9.0/BEEBOOK-1.9.0.apk",
- "sha256": "1817ab0d44d6f8897c3c93aa672c51a93f9e2bd44ec38cffd62403bbd960e179",
- "notes": "BEEBOOK v1.9.0 premium realistic redo: applying a skin now re-skins the WHOLE app instantly - main account, Home, Profile, Chats, Market, Reels, Friends, Alerts, Search, Create, menus, top bar and bottom nav - and syncs to friends. Rich original art: realistic aggressive bee mascot, preset skin backdrops (Garage Green, Party Pop, Electric Blue, Sunset Strip, Midnight), default cover art, glass cards, gradients and shadows. Imported image skins become the background everywhere with opacity/blur/darken/position honoured. Cover photo, circle profile photo left, OG profile modules kept. All functions preserved: messenger/calls/gallery/video/marketplace/battery/update options/contacts/history. Same package/signing, installs over the top, do not uninstall."
+ "versionCode": 109010,
+ "versionName": "1.9.1",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v1.9.1/BEEBOOK-1.9.1.apk",
+ "sha256": "a5edbb19d25c26aa357f8adfe171d5eb43580666d6fa9b620a005e835836297b",
+ "notes": "BEEBOOK v1.9.1 people search upgrade: search by real name with a space (Josh Hutton) or @username, everyone matching shows with profile photo, name and @username so same-name people can be told apart. Tap a person to view their profile preview (cover, photo, bio, location, interests, friend count) before sending a friend request. Partial name and username search, case/@/underscore normalisation. Premium skin-aware Add a mate sheet, no grey dialog. Relay directory search/preview signed and discoverable-only. All functions preserved. Same package/signing, installs over the top, do not uninstall."
 }
