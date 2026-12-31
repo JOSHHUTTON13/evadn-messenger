@@ -1,7 +1,7 @@
 {
- "versionCode": 202000,
- "versionName": "2.2.0",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.2.0/BEEBOOK-2.2.0.apk",
- "sha256": "f58315cec42ece7da4ca2c7336ad354273587f4db5560645c6f6ff894d427613",
- "notes": "BEEBOOK v2.2.0: account login \u2014 save an email + password login. Create account links this phone exactly as it is (identity code/keys, mates, chats, profile, skin, username) and backs it up encrypted on the relay; log in on a new phone to restore it all (merged, nothing deleted). Password never leaves the phone and is never stored: the relay holds only a salted hash of a login proof plus ciphertext it cannot read. Change password, log out, delete account, auto-backup every 6h. No email verification and no forgot-password reset \u2014 stated plainly in the app. All functions/contacts/history preserved, same package/signing, installs over the top, do not uninstall."
+ "versionCode": 203000,
+ "versionName": "2.3.0",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.3.0/BEEBOOK-2.3.0.apk",
+ "sha256": "c2254dfefa30986bb3ba366c7f117a8fcddc8693402308ffb5db96d147c4c305",
+ "notes": "BEEBOOK v2.3.0: forgot password + first-download welcome. Fresh installs open with Sign in / Create account / Skip as guest (existing identity never locked out). Forgot password emails a one-use 30-minute reset link (hashed token, rate-limited, sessions revoked on reset) opening the reset page or the app deep link; backup is kept via server-assisted recovery wrap, stated plainly in the app. Email sender must be switched on first (Resend API key or Cloudflare Email on a verified domain) \u2014 until then the app/relay say so plainly and no email is faked. Password never leaves the phone or is stored. All functions/contacts/history preserved, same package/signing, installs over the top, do not uninstall."
 }
