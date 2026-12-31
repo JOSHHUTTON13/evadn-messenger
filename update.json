@@ -1,7 +1,7 @@
 {
- "versionCode": 201000,
- "versionName": "2.1.0",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.1.0/BEEBOOK-2.1.0.apk",
- "sha256": "b261c3ec308b29caf9679aad808bf77426f8a039be3b9cf43c97cb52392d9eee",
- "notes": "BEEBOOK v2.1.0: refined icon tiles replace chunky green circles app-wide (menu/top bar/close/badge, fine glyphs, subtle glass, skin-tinted; avatars/swatches stay round). Share the Love: 4 loves a day to give, max 1 per profile per day, resets NZ midnight, profile shows love count + exact remaining, Give love + Share profile on mate profiles and people preview/search, friends-or-discoverable only, relay-counted signed allowance. Refined modern design, profile-disappearing fix, global skins, cover/circle-left/OG modules and all functions/contacts/history preserved. Same package/signing, installs over the top, do not uninstall."
+ "versionCode": 201010,
+ "versionName": "2.1.1",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.1.1/BEEBOOK-2.1.1.apk",
+ "sha256": "688572098ba6e9cc903a9cd82a8897686901e0484ac7bb1636f26bcc8308889b",
+ "notes": "BEEBOOK v2.1.1: custom skin choice locks in instantly. Every editor choice (preset, custom colours, frame, stickers, font, effects sliders, imported image) autosaves synchronously with read-back verification and a verified backup, exact locked-in confirmation, local skin master over cache/relay refresh, relay sync debounced and queued for retry on any failure. Leaving editor, navigating, refreshing or restarting no longer reverts custom colours/image. All functions/contacts/history preserved, same package/signing, installs over the top, do not uninstall."
 }
