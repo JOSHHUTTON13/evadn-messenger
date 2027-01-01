@@ -1,7 +1,7 @@
 {
- "versionCode": 204030,
- "versionName": "2.4.3",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.4.3/BEEBOOK-2.4.3.apk",
- "sha256": "a9dab4b2790c5bddba43f0591ddf5523bc47b304649d879197aef5c46614422c",
- "notes": "BEEBOOK v2.4.3: friend requests now stored on relay and delivered even if other phone was offline/closed, with push wake, inbox sync on open/connect, accept/decline response sync. Design/features preserved, same package/signing, installs over the top, do not uninstall."
+ "versionCode": 204040,
+ "versionName": "2.4.4",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.4.4/BEEBOOK-2.4.4.apk",
+ "sha256": "a4023d7eaa748bc569eec20872502b8db384d6f0e923105951b111875e86a8f8",
+ "notes": "BEEBOOK v2.4.4: aggressive bee is now the app icon everywhere \u2014 launcher/adaptive/round/themed, notification silhouette + bee face large icon, splash, in-app mascot, PC and web icons. Friend-request stored-inbox fix from v2.4.3 kept. Design/data preserved, same package/signing, installs over the top, do not uninstall."
 }
