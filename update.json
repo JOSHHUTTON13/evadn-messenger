@@ -1,7 +1,7 @@
 {
- "versionCode": 204020,
- "versionName": "2.4.2",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.4.2/BEEBOOK-2.4.2.apk",
- "sha256": "000478434abc13e2cc33f4789e7f31992d0220f7779bb0ba32749f97040f875a",
- "notes": "BEEBOOK v2.4.2: copy/paste and links in chat. Long-press message text to select/copy, long-press bubble for Copy text / Copy link / Open link, tap underlined http/https/www links to open in browser, paste into composer with native long-press Paste. Design/features preserved, same package/signing, installs over the top, do not uninstall."
+ "versionCode": 204030,
+ "versionName": "2.4.3",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.4.3/BEEBOOK-2.4.3.apk",
+ "sha256": "a9dab4b2790c5bddba43f0591ddf5523bc47b304649d879197aef5c46614422c",
+ "notes": "BEEBOOK v2.4.3: friend requests now stored on relay and delivered even if other phone was offline/closed, with push wake, inbox sync on open/connect, accept/decline response sync. Design/features preserved, same package/signing, installs over the top, do not uninstall."
 }
