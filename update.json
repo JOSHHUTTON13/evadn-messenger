@@ -1,7 +1,7 @@
 {
- "versionCode": 209360,
- "versionName": "2.9.36",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.9.36/BEEBOOK-2.9.36.apk",
- "sha256": "15effb4e30032fc562eef857f005da1c4a21ace4a5f4228f0b97baf1d2339557",
- "notes": "BEEBOOK v2.9.36: wider, bolder profile-song download arrows. Includes Chromebook fullscreen, profile four-box, favourite music/besties/things, up to 10 profile songs, comment reactions and scribble pad. Same package/signing, installs over the top, do not uninstall."
+ "versionCode": 209370,
+ "versionName": "2.9.37",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.9.37/BEEBOOK-2.9.37.apk",
+ "sha256": "dc98fa3f85f5395a34a8bf3f8ea19784c0de603f0257eb926b2be004f5d9ab07",
+ "notes": "BEEBOOK v2.9.37: removed circles/outlines around profile-song download and delete buttons, same icon size and tap targets. Includes wider download arrows, Chromebook fullscreen, profile four-box, favourite music/besties/things, up to 10 profile songs, comment reactions and scribble pad. Same package/signing, installs over the top, do not uninstall."
 }
