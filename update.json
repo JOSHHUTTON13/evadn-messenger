@@ -1,7 +1,7 @@
 {
- "versionCode": 204040,
- "versionName": "2.4.4",
- "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.4.4/BEEBOOK-2.4.4.apk",
- "sha256": "a4023d7eaa748bc569eec20872502b8db384d6f0e923105951b111875e86a8f8",
- "notes": "BEEBOOK v2.4.4: aggressive bee is now the app icon everywhere \u2014 launcher/adaptive/round/themed, notification silhouette + bee face large icon, splash, in-app mascot, PC and web icons. Friend-request stored-inbox fix from v2.4.3 kept. Design/data preserved, same package/signing, installs over the top, do not uninstall."
+ "versionCode": 209350,
+ "versionName": "2.9.35",
+ "apkUrl": "https://github.com/JOSHHUTTON13/evadn-messenger/releases/download/v2.9.35/BEEBOOK-2.9.35.apk",
+ "sha256": "7101717623ebf9b06c6d130465c06d94d59058c06ad1ff7bb52212d61543c661",
+ "notes": "BEEBOOK v2.9.35: Chromebook fullscreen/resizable layout with side rail, mouse/trackpad and keyboard support; profile four-box with Share the Love, favourite music/besties/things, up to 10 profile songs with mate playback, favourites and re-download; comment reactions, scribble pad, story ring, pull-to-refresh, group chats, profile details, online status and new BEE BOOK icon. Same package/signing, installs over the top, do not uninstall."
 }
